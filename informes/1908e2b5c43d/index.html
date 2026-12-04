@@ -113,8 +113,6 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
 .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;font-size:19px;background:var(--bgc,#eef2ff);margin-bottom:10px}
 .stat:nth-child(1){--bgc:var(--c1s)}.stat:nth-child(2){--bgc:var(--c2s)}.stat:nth-child(3){--bgc:var(--c3s)}.stat:nth-child(4){--bgc:var(--c4s)}
 .fact .fi{flex:none;width:30px;height:30px;border-radius:10px;background:var(--s);display:grid;place-items:center;font-size:15px;align-self:center}
-.row i:before{margin-right:5px}
-.row.q i:before{content:"🎯"}.row.s i:before{content:"💰"}.row.m i:before{content:"📏"}
 .bars{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:12px}
 .bar{display:grid;grid-template-columns:230px 1fr 56px;gap:12px;align-items:center;margin:11px 0;font-size:14.5px}
 .bar .t{height:14px;border-radius:99px;background:#eef1f7;overflow:hidden}
@@ -151,6 +149,18 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
 .ft2 .lg{border-top:1px solid rgba(255,255,255,.09);padding-top:20px;display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;font-size:12.5px;color:#7f908c}
 .ft2 .lg b{color:#d9c39a;font-weight:600}
 @media(max-width:560px){.gap td:nth-child(1):before{content:"El sitio decía · ";color:var(--mut);font-weight:700;font-size:13px;display:block}.gap td:nth-child(2):before{content:"La gente busca · ";color:var(--mut);font-weight:700}.gap td:nth-child(3):before{content:"Veredicto · ";color:var(--mut);font-weight:700}}
+
+.i{width:1em;height:1em;flex:none;vertical-align:-.14em;fill:none}
+.ic{color:var(--c1)}.stat:nth-child(2) .ic{color:var(--c2)}.stat:nth-child(3) .ic{color:var(--c3)}.stat:nth-child(4) .ic{color:var(--c4)}
+.ic .i{width:21px;height:21px}
+.fi{color:var(--c)}.fi .i{width:17px;height:17px}
+.chip .i{width:15px;height:15px;vertical-align:-.2em;margin-right:2px}
+h2 .i{width:.8em;height:.8em;color:var(--c1);vertical-align:-.08em;margin-right:4px}
+.row i .i{width:12px;height:12px;vertical-align:-.16em;margin-right:5px;stroke-width:2.2}
+.bar .n{display:flex;align-items:center;gap:8px}.bar .n .i{width:17px;height:17px;color:var(--c)}
+.map b{display:flex;align-items:center;gap:8px}.map b .i{width:18px;height:18px}
+.call h3{display:flex;align-items:center;gap:9px}.call h3 .i{width:21px;height:21px}
+.qs .i{display:none}
 .bar-m{display:none}
 @media(max-width:820px){.cities{grid-template-columns:1fr 1fr}.ft2 .g{grid-template-columns:1fr 1fr}.ft2 .g>div:first-child{grid-column:1/-1}}
 @media(max-width:560px){
@@ -166,20 +176,20 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
  .stat{padding:14px 14px 12px}.stat span{font-size:12.5px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-</style></head><body>
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol><symbol id="i-family" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.8.2 5 2.4 5 5.8"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.3A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol><symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 5-5"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5z"/></symbol><symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol><symbol id="i-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol><symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.5 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.6-.8-1.5-1.2-2.5-1.2-1.4 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-1.9-.4-2.5-1.2M12 6v2M12 16v2"/></symbol><symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol></svg>
 <section class="hero"><div class="w">
 <span class="kick">Boostraffic · mapa de canales</span>
 <h1>Cómo le llegan los clientes a <em>C&amp;C Firma de Abogados</em></h1>
 <p class="sub">Qué escribe la gente en Google antes de contratar un abogado, por qué canal termina hablándole y qué hace su sitio en cada paso. Con 289 búsquedas reales medidas.</p>
-<div class="chips"><span class="chip a">🔎 Buscan</span><span class="arr">→</span><span class="chip b">⚖️ Comparan</span><span class="arr">→</span><span class="chip c">💬 Le escriben</span><span class="arr">→</span><span class="chip d">🤝 Lo recomiendan</span></div>
+<div class="chips"><span class="chip a"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> Buscan</span><span class="arr">→</span><span class="chip b"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-scale"/></svg> Comparan</span><span class="arr">→</span><span class="chip c"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg> Le escriben</span><span class="arr">→</span><span class="chip d"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-star"/></svg> Lo recomiendan</span></div>
 <p class="hero-note">Colombia · New York · Florida · medición del 4 de diciembre de 2026</p>
 </div></section>
 <main class="w">
 <div class="stats">
-<div class="stat"><div class="ic">🔎</div><b>289</b><span>formas distintas de buscar un abogado, medidas en Google Colombia</span></div>
-<div class="stat"><div class="ic">👨‍👩‍👧</div><b>45,7</b><span>índice de interés en «divorcio»: la materia más buscada de la firma</span></div>
-<div class="stat"><div class="ic">💬</div><b>93,1%</b><span>de los colombianos usa WhatsApp</span></div>
-<div class="stat"><div class="ic">🌐</div><b>1 → 13</b><span>páginas del sitio: una por cada cosa que la gente busca</span></div>
+<div class="stat"><div class="ic"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></div><b>289</b><span>formas distintas de buscar un abogado, medidas en Google Colombia</span></div>
+<div class="stat"><div class="ic"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-family"/></svg></div><b>45,7</b><span>índice de interés en «divorcio»: la materia más buscada de la firma</span></div>
+<div class="stat"><div class="ic"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg></div><b>93,1%</b><span>de los colombianos usa WhatsApp</span></div>
+<div class="stat"><div class="ic"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></div><b>1 → 13</b><span>páginas del sitio: una por cada cosa que la gente busca</span></div>
 </div>
 <div class="verdict"><b>En una línea:</b> quien necesita un abogado <b>busca el trámite, no la especialidad</b>: escribe «desalojo», «cuota alimentaria» o «comprar propiedad en Estados Unidos», compara y <b>le escribe por WhatsApp</b>. Su sitio tiene que llamarse como la gente lo llama.</div>
 
@@ -187,38 +197,38 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
 <p class="lead">En cada etapa: dónde está la persona, qué quiere y qué hace su sitio por usted.</p>
 
 <article class="stage s1"><div class="sh"><div class="sn">01</div><div><h3>Descubrimiento</h3><small>Conoce a la firma antes de necesitarla</small></div></div><div class="sb"><div class="col"><div class="lab">Dónde está la gente</div>
-<p class="fact"><span class="fi">🎵</span><b>44 M</b><span>de alcance de TikTok en Colombia, con +16,8% en un año.</span></p>
-<p class="fact"><span class="fi">📸</span><b>22,5 M</b><span>de alcance de Instagram. El 45% se inspira ahí antes de comprar.</span></p>
-<p class="fact"><span class="fi">▶️</span><b>35%</b><span>usa YouTube para inspirarse.</span></p></div>
-<div class="col"><div class="row q"><i>Quiere</i>Saber que existe una firma seria que entiende su situación, sea en Colombia o en Estados Unidos.</div>
-<div class="row s"><i>Su sitio</i>Un mensaje claro desde el primer segundo: abogados en Colombia, New York y Florida, con servicio en español e inglés.</div>
-<div class="row m"><i>Mide</i>Visitas desde redes y desde el nombre de la firma.</div></div></div></article>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-music"/></svg></span><b>44 M</b><span>de alcance de TikTok en Colombia, con +16,8% en un año.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-camera"/></svg></span><b>22,5 M</b><span>de alcance de Instagram. El 45% se inspira ahí antes de comprar.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span><b>35%</b><span>usa YouTube para inspirarse.</span></p></div>
+<div class="col"><div class="row q"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-target"/></svg>Quiere</i>Saber que existe una firma seria que entiende su situación, sea en Colombia o en Estados Unidos.</div>
+<div class="row s"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>Su sitio</i>Un mensaje claro desde el primer segundo: abogados en Colombia, New York y Florida, con servicio en español e inglés.</div>
+<div class="row m"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg>Mide</i>Visitas desde redes y desde el nombre de la firma.</div></div></div></article>
 
 <article class="stage s2"><div class="sh"><div class="sn">02</div><div><h3>Comparación</h3><small>Ya tiene el problema y lo busca en Google</small></div></div><div class="sb"><div class="col"><div class="lab">Dónde está la gente</div>
-<p class="fact"><span class="fi">🔎</span><b>~91%</b><span>de las búsquedas son en Google; el 46% con intención local.</span></p>
-<p class="fact"><span class="fi">📍</span><b>+126%</b><span>más tráfico para los 3 primeros de Google Maps frente a las posiciones 4–10.</span></p>
-<p class="fact"><span class="fi">⚖️</span><b>10 formas</b><span>de escribir «cuota alimentaria», «divorcio» o «patria potestad»: el mercado ya existe.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></span><b>~91%</b><span>de las búsquedas son en Google; el 46% con intención local.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg></span><b>+126%</b><span>más tráfico para los 3 primeros de Google Maps frente a las posiciones 4–10.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-scale"/></svg></span><b>10 formas</b><span>de escribir «cuota alimentaria», «divorcio» o «patria potestad»: el mercado ya existe.</span></p>
 <div class="qs"><span>cuota alimentaria</span><span>divorcio unilateral</span><span>desalojo en colombia</span><span>inquilino no paga alquiler</span><span>comprar propiedad en estados unidos siendo extranjero</span><span>eviction lawyer for landlords</span></div></div>
-<div class="col"><div class="row q"><i>Quiere</i>Encontrar a alguien que hable de su problema con sus palabras, y confiar antes de escribir.</div>
-<div class="row s"><i>Su sitio</i>Una página por cada búsqueda («desalojo en Colombia», «cuota alimentaria», «eviction lawyer for landlords»), con preguntas frecuentes y datos para Google.</div>
-<div class="row m"><i>Mide</i>Consultas y posición en Google Search Console.</div></div></div></article>
+<div class="col"><div class="row q"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-target"/></svg>Quiere</i>Encontrar a alguien que hable de su problema con sus palabras, y confiar antes de escribir.</div>
+<div class="row s"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>Su sitio</i>Una página por cada búsqueda («desalojo en Colombia», «cuota alimentaria», «eviction lawyer for landlords»), con preguntas frecuentes y datos para Google.</div>
+<div class="row m"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg>Mide</i>Consultas y posición en Google Search Console.</div></div></div></article>
 
 <article class="stage s3"><div class="sh"><div class="sn">03</div><div><h3>Contacto</h3><small>Le escribe para contar su caso</small></div></div><div class="sb"><div class="col"><div class="lab">Dónde está la gente</div>
-<p class="fact"><span class="fi">💬</span><b>93,1%</b><span>de los colombianos usa WhatsApp.</span></p>
-<p class="fact"><span class="fi">🛒</span><b>84,1%</b><span>de las tiendas online ya vende por WhatsApp: es donde la gente espera ser atendida.</span></p>
-<p class="fact"><span class="fi">📞</span><b>Y más</b><span>llamada, para quien prefiere hablar.</span></p></div>
-<div class="col"><div class="row q"><i>Quiere</i>Una respuesta rápida y confidencial, sin llenar formularios largos.</div>
-<div class="row s"><i>Su sitio</i>Botón de WhatsApp y de llamada siempre a la mano, con el mismo número en todas las páginas y consulta por Google Meet.</div>
-<div class="row m"><i>Mide</i>Clics a WhatsApp por página (con el píxel de Meta instalado).</div></div></div></article>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg></span><b>93,1%</b><span>de los colombianos usa WhatsApp.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-cart"/></svg></span><b>84,1%</b><span>de las tiendas online ya vende por WhatsApp: es donde la gente espera ser atendida.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg></span><b>Y más</b><span>llamada, para quien prefiere hablar.</span></p></div>
+<div class="col"><div class="row q"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-target"/></svg>Quiere</i>Una respuesta rápida y confidencial, sin llenar formularios largos.</div>
+<div class="row s"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>Su sitio</i>Botón de WhatsApp y de llamada siempre a la mano, con el mismo número en todas las páginas y consulta por Google Meet.</div>
+<div class="row m"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg>Mide</i>Clics a WhatsApp por página (con el píxel de Meta instalado).</div></div></div></article>
 
 <article class="stage s4"><div class="sh"><div class="sn">04</div><div><h3>Recomendación</h3><small>Quien quedó satisfecho lo comenta</small></div></div><div class="sb"><div class="col"><div class="lab">Dónde está la gente</div>
-<p class="fact"><span class="fi">⭐</span><b>Reseñas</b><span>de Google que dan confianza al siguiente cliente.</span></p>
-<p class="fact"><span class="fi">🏠</span><b>Propietarios</b><span>y administradores que recomiendan a quien les resolvió un desalojo.</span></p></div>
-<div class="col"><div class="row q"><i>Quiere</i>Poder recomendar a alguien de confianza.</div>
-<div class="row s"><i>Su sitio</i>Una ficha de Google propia con reseñas reales y páginas que cada cliente pueda compartir por WhatsApp.</div>
-<div class="row m"><i>Mide</i>Reseñas nuevas y llamadas desde la ficha.</div></div></div></article>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span><b>Reseñas</b><span>de Google que dan confianza al siguiente cliente.</span></p>
+<p class="fact"><span class="fi"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg></span><b>Propietarios</b><span>y administradores que recomiendan a quien les resolvió un desalojo.</span></p></div>
+<div class="col"><div class="row q"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-target"/></svg>Quiere</i>Poder recomendar a alguien de confianza.</div>
+<div class="row s"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-monitor"/></svg>Su sitio</i>Una ficha de Google propia con reseñas reales y páginas que cada cliente pueda compartir por WhatsApp.</div>
+<div class="row m"><i><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg>Mide</i>Reseñas nuevas y llamadas desde la ficha.</div></div></div></article>
 
-<h2>⚖️ Lo que la firma decía y lo que la gente busca</h2>
+<h2><svg class="i" aria-hidden="true" focusable="false"><use href="#i-scale"/></svg> Lo que la firma decía y lo que la gente busca</h2>
 <p class="lead">El estudio compara cada servicio del sitio anterior con la frase que la gente escribe de verdad.</p>
 <div class="tw"><table class="gap"><thead><tr><th>El sitio decía</th><th>La gente busca</th><th>Veredicto</th></tr></thead><tbody>
 <tr class="r1"><td>«Asesoría transfronteriza» · «abogado binacional»</td><td>«abogado en miami», «comprar propiedad en estados unidos desde colombia»</td><td class="v"><span class="tag r">Sin demanda</span> Nadie busca el adjetivo</td></tr>
@@ -228,17 +238,17 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
 <tr class="r1"><td>«Evictions · holdover»</td><td>«eviction lawyer for landlords», «holdover tenant»</td><td class="v"><span class="tag g">Coincide</span> Va en una página en inglés</td></tr>
 </tbody></table></div>
 
-<h2>📊 Qué materia busca más la gente</h2>
+<h2><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chart"/></svg> Qué materia busca más la gente</h2>
 <p class="lead">Interés relativo en Google Trends (12 meses, Colombia). Es proporción entre materias, no número de búsquedas.</p>
 <div class="bars">
-<div class="bar" style="--c:var(--c3)"><span class="n">👨‍👩‍👧 Divorcio</span><div class="t"><i style="width:100%"></i></div><b>45,7</b></div>
-<div class="bar" style="--c:var(--c2)"><span class="n">💰 Cuota alimentaria</span><div class="t"><i style="width:58.9%"></i></div><b>26,9</b></div>
-<div class="bar" style="--c:var(--c1)"><span class="n">🏠 Desalojo</span><div class="t"><i style="width:15.3%"></i></div><b>7,0</b></div>
-<div class="bar" style="--c:var(--c4)"><span class="n">💼 Abogado laboral</span><div class="t"><i style="width:9.6%"></i></div><b>4,4</b></div>
+<div class="bar" style="--c:var(--c3)"><span class="n"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-family"/></svg> Divorcio</span><div class="t"><i style="width:100%"></i></div><b>45,7</b></div>
+<div class="bar" style="--c:var(--c2)"><span class="n"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-coin"/></svg> Cuota alimentaria</span><div class="t"><i style="width:58.9%"></i></div><b>26,9</b></div>
+<div class="bar" style="--c:var(--c1)"><span class="n"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-home"/></svg> Desalojo</span><div class="t"><i style="width:15.3%"></i></div><b>7,0</b></div>
+<div class="bar" style="--c:var(--c4)"><span class="n"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-brief"/></svg> Abogado laboral</span><div class="t"><i style="width:9.6%"></i></div><b>4,4</b></div>
 </div>
 <p class="lead" style="margin-top:12px">Familia trae el volumen; desalojo trae pocas búsquedas pero de un propietario con un inmueble ocupado, que decide rápido. Por eso el sitio atiende las dos.</p>
 
-<h2>📍 Dónde ya se busca por ciudad</h2>
+<h2><svg class="i" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg> Dónde ya se busca por ciudad</h2>
 <p class="lead">Cuántas formulaciones distintas devuelve Google al preguntar «práctica + ciudad». Más formulaciones: la gente ya escribe esa combinación.</p>
 <div class="bars">
 <div class="bar" style="--c:var(--c1)"><span class="n">Cali</span><div class="t"><i style="width:100%"></i></div><b>51</b></div>
@@ -251,15 +261,15 @@ tr.r1 td:first-child{color:var(--c1)}tr.r2 td:first-child{color:var(--c2)}tr.r3 
 
 <h2>Qué hace su sitio en cada etapa</h2>
 <div class="map">
-<div><b>🔎 Que lo encuentren</b>13 páginas, una por cada búsqueda: desalojo, inquilino moroso, contrato de arrendamiento, divorcio, cuota alimentaria, custodia, laboral para empresas, contratos internacionales, propiedad y empresa en EE. UU., y dos en inglés.</div>
-<div><b>⚡ Que cargue rápido</b>100 sobre 100 en accesibilidad, buenas prácticas y SEO, y 97–99 en velocidad, en celular y computador (Google PageSpeed).</div>
-<div><b>🤝 Que den confianza</b>Diseño sobrio en negro y dorado, preguntas frecuentes y aviso claro de que la página es informativa.</div>
-<div><b>💬 Que le escriban</b>WhatsApp y llamada siempre a la mano, con un solo número en todo el sitio.</div>
+<div><b><svg class="i" aria-hidden="true" focusable="false"><use href="#i-search"/></svg> Que lo encuentren</b>13 páginas, una por cada búsqueda: desalojo, inquilino moroso, contrato de arrendamiento, divorcio, cuota alimentaria, custodia, laboral para empresas, contratos internacionales, propiedad y empresa en EE. UU., y dos en inglés.</div>
+<div><b><svg class="i" aria-hidden="true" focusable="false"><use href="#i-bolt"/></svg> Que cargue rápido</b>100 sobre 100 en accesibilidad, buenas prácticas y SEO, y 97–99 en velocidad, en celular y computador (Google PageSpeed).</div>
+<div><b><svg class="i" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg> Que den confianza</b>Diseño sobrio en negro y dorado, preguntas frecuentes y aviso claro de que la página es informativa.</div>
+<div><b><svg class="i" aria-hidden="true" focusable="false"><use href="#i-chat"/></svg> Que le escriban</b>WhatsApp y llamada siempre a la mano, con un solo número en todo el sitio.</div>
 </div>
 
 <div class="two">
-<div class="call yes"><h3>✅ Ya está hecho</h3><p>Sitio corregido y visible para Google, 12 páginas nuevas según las búsquedas reales, datos estructurados, mapa del sitio con 13 páginas y portada reordenada hacia lo que más se busca.</p></div>
-<div class="call no"><h3>⏳ Falta, con datos de la firma</h3><p>Volumen y costo por palabra (Planificador de Google Ads), alta en Search Console, zona de operación para las páginas de Cali y Bogotá, aviso de privacidad y píxel de Meta.</p></div>
+<div class="call yes"><h3><svg class="i" aria-hidden="true" focusable="false"><use href="#i-check"/></svg> Ya está hecho</h3><p>Sitio corregido y visible para Google, 12 páginas nuevas según las búsquedas reales, datos estructurados, mapa del sitio con 13 páginas y portada reordenada hacia lo que más se busca.</p></div>
+<div class="call no"><h3><svg class="i" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg> Falta, con datos de la firma</h3><p>Volumen y costo por palabra (Planificador de Google Ads), alta en Search Console, zona de operación para las páginas de Cali y Bogotá, aviso de privacidad y píxel de Meta.</p></div>
 </div>
 
 <div class="next"><h2>Siguiente paso</h2><p>Con este mapa se prioriza lo que sigue: medir con Search Console qué consultas ya traen visitas y construir primero las páginas que más cerca están de la primera pantalla de Google.</p>
