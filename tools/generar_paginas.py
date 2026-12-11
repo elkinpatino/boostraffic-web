@@ -298,7 +298,7 @@ for slug,h in paginas.items():
     os.makedirs(os.path.join(ROOT,slug),exist_ok=True)
     open(os.path.join(ROOT,slug,"index.html"),"w").write(h)
 
-urls=[("/",1.0)]+[(f"/{s}/",0.9 if s.startswith("seo-local-bogota") or s=="como-aparecer-primero-en-google-maps" else 0.8) for s in paginas]+[("/privacy.html",0.3)]
+urls=[("/",1.0)]+[(f"/{s}/",0.9 if s.startswith("seo-local-bogota") or s=="como-aparecer-primero-en-google-maps" else 0.8) for s in paginas]+[("/privacy.html",0.3)]+[("/diseno-paginas-web/",0.8)]
 xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{HOY}</lastmod>\n    <priority>{p}</priority>\n  </url>\n" for u,p in urls)+"</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(xml)
 print(len(paginas),"páginas:",", ".join(paginas))
@@ -414,7 +414,7 @@ for slug,(title,desc,h1,lead,crumb,body) in legales.items():
     os.makedirs(os.path.join(ROOT,slug),exist_ok=True)
     open(os.path.join(ROOT,slug,"index.html"),"w").write(paginas[slug])
 
-urls=[("/",1.0)]+[(f"/{s}/",0.9 if s.startswith("seo-local-bogota") or s=="como-aparecer-primero-en-google-maps" else (0.3 if s in legales else (0.6 if s in ("contacto","sobre-nosotros","ciudades","sectores") else (0.7 if s.startswith("guias") else 0.8)))) for s in paginas]
+urls=[("/",1.0)]+[(f"/{s}/",0.9 if s.startswith("seo-local-bogota") or s=="como-aparecer-primero-en-google-maps" else (0.3 if s in legales else (0.6 if s in ("contacto","sobre-nosotros","ciudades","sectores") else (0.7 if s.startswith("guias") else 0.8)))) for s in paginas]+[("/diseno-paginas-web/",0.8)]
 xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url>\n    <loc>{BASE}{u}</loc>\n    <lastmod>{HOY}</lastmod>\n    <priority>{p}</priority>\n  </url>\n" for u,p in urls)+"</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(xml)
 print("total",len(paginas))

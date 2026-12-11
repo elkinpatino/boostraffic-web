@@ -29,6 +29,7 @@ COPY politica-de-cookies /usr/share/nginx/html/politica-de-cookies
 COPY garantia-y-reembolsos /usr/share/nginx/html/garantia-y-reembolsos
 COPY eliminacion-de-datos /usr/share/nginx/html/eliminacion-de-datos
 COPY sobre-nosotros /usr/share/nginx/html/sobre-nosotros
+COPY diseno-paginas-web /usr/share/nginx/html/diseno-paginas-web
 COPY contacto /usr/share/nginx/html/contacto
 COPY site.css /usr/share/nginx/html/site.css
 COPY site.js /usr/share/nginx/html/site.js
